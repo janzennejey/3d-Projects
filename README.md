@@ -1,6 +1,7 @@
-# 3d-Projects
+# 3D-Projects
 
-- 📱 3D Phone Holder Modeling Project
+# 3D Phone Holder Modeling Project
+
 This is my first 3D CAD design practice project for additive manufacturing.
 Task: Desktop phone stand modeling
 Tool used: Creo Parametric 3D
